@@ -1,4 +1,4 @@
-## To Deploy Agent i use Minikube and Docker Hub (Container Registry)
+## To Deploy Agent we use Minikube and Docker Hub (Container Registry)
 
 ### What is Docker Hub?
 Docker Hub is a cloud-based repository service where developers can store, share, and manage Docker container images. It serves as a centralized platform for distributing and collaborating on Docker images, much like a code repository but specifically for containerized applications.
